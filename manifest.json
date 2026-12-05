@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Unobtainables v1.1.14",
+    "description": "Adds almost all unobtainable items to the Creative Menu.",
+    "uuid": "47d405a1-01d2-41fd-9013-148609af4feb",
+    "version": [1, 1, 14],
+    "min_engine_version": [1, 26, 60]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "f2166951-ba73-489d-9b37-131e2d8fc1e3",
+      "version": [1, 1, 14]
+    }
+  ]
+}
